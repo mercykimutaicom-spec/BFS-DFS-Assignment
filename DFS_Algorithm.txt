@@ -1,0 +1,24 @@
+
+ALGORITHM: DEPTH-FIRST SEARCH (DFS)
+
+Step 1: Start.
+
+Step 2: Mark all vertices as unvisited.
+
+Step 3: Select the starting vertex.
+
+Step 4: Mark the starting vertex as visited.
+
+Step 5: Display the starting vertex.
+
+Step 6: For each adjacent vertex:
+
+        a. Check whether the vertex has been visited.
+
+        b. If the vertex is unvisited:
+              i. Recursively call DFS for that vertex.
+
+Step 7: Backtrack when there are no more
+        unvisited adjacent vertices.
+
+Step 8: Stop.
